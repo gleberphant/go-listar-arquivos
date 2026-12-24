@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 )
 
-func ListarArquivosPasta(diretorio string, extensao string) []string {
+func ListFilesInDir(diretorio string, extensao string) []string {
 
 	var listaArquivos []string
 
